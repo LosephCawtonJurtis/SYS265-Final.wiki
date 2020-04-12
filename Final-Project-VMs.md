@@ -1,3 +1,4 @@
+WAN IP 10.0.17.35
 |Name  |IP | Description|
 |------|---|---|
 | dc1  |   | Domain Controller Server Core|
