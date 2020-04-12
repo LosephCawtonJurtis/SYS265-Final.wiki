@@ -11,5 +11,5 @@ WAN IP 10.0.17.35
 | mgmt1|   | Server GUI Domain Admin|
 | mgtm2|   | Ubuntu Ansible Controller|
 | util |   | Centos 7 Application Server|
-| w1   |   | Centos 7 DHCP Services|
-| w2   |   | Centos 7 DHCP Services|
+| w1   |   | Windows 10 |
+| w2   |   | Windows 10 |
