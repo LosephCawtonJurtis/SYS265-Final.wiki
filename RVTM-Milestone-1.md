@@ -1,7 +1,8 @@
 **#1 Requirement/POC**
+
 1/ Christopher Adkins
 
-Wks1 and Wks2 are domain joined
+Ws1 and Ws2 are domain joined
 
 Redundant ADDS
 
