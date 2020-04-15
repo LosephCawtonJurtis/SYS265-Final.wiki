@@ -10,6 +10,7 @@
 ### FW-1
     Set WAN to interface em0 and IP to 10.0.17.35
     Set LAN to interface em1 and IP to 10.0.5.1
+    Set Upstream to 10.0.17.2
     No Vlans, no IPV6, do not revert to http
 
     Web Config
