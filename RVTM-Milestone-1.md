@@ -42,3 +42,6 @@ Each system is able to send reply packets
 
 **PASS/FAIL**
 
+## Setup Process:
+[[Milestone 1 setup]]
+
