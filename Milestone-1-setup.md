@@ -15,10 +15,10 @@
 *  No Vlans, no IPV6, do not revert to http
 
 ###  Web Config
-*     Set hostname FW-1
-*     Uncheck the box blocking RFC 1918 
-*     Set Primary DNS to 8.8.8.8
-*     Set domain to sys.local
+* Set hostname to FW-1
+* Uncheck the blocking RFC 1918 box 
+* Set Primary DNS to 8.8.8.8
+* Set domain to sys.local
 
 ### Ad-01 Setup
 
