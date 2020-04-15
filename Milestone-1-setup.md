@@ -7,13 +7,14 @@
     Windows Workstation-1: 10.0.5.5
     Windows Workstation-2: 10.0.5.6
 	
-### FW-1
+### FW-1 Setup
+   ###  Server Side
     Set WAN to interface em0 and IP to 10.0.17.35
     Set LAN to interface em1 and IP to 10.0.5.1
     Set Upstream to 10.0.17.2
     No Vlans, no IPV6, do not revert to http
 
-    Web Config
+   ###  Web Config
     Set hostname FW-1
     Uncheck the box blocking RFC 1918 
     Set Primary DNS to 8.8.8.8
