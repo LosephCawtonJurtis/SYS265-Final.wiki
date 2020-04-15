@@ -1,11 +1,11 @@
 ### Networking:
 
-        Gateway: 10.0.5.1
-        Windows AD-1: 10.0.5.2
-        Windows AD-2: 10.0.5.3
-        Windows Mgmt-1: 10.0.5.4
-	    Windows Workstation-1: 10.0.5.5
-        Windows Workstation-2: 10.0.5.6
+    Gateway: 10.0.5.1
+    Windows AD-1: 10.0.5.2
+    Windows AD-2: 10.0.5.3
+    Windows Mgmt-1: 10.0.5.4
+    Windows Workstation-1: 10.0.5.5
+    Windows Workstation-2: 10.0.5.6
 	
 ### Ad-01 Setup
 
