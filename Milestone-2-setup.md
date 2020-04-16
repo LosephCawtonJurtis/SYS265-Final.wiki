@@ -20,6 +20,8 @@ Install dhcp - Sudo yum install dhcp -y
 * Sudo -i
 * Vim /etc/dhcp/dhcpd.conf
 
+[dhcp1 conf](https://github.com/LosephCawtonJurtis/SYS265-Final/blob/master/dhcp1%20dhcpd.conf)
+
 enable DHCPD service
 * Systemctl start dhcpd
 * systemctl status dhcpd
@@ -33,8 +35,9 @@ Prepare the firewall
 dhcp2
 * create wheel user controller again
 * same network config except 10.0.5.8/24 is the address
-* install dhcp
-* Open the .conf add the same lines except for the range which is 10.0.5.125 10.0.5.150
+* install dhcp, Open the .conf again and add these slightly different lines
+
+[dhcp2 conf](https://github.com/LosephCawtonJurtis/SYS265-Final/blob/master/dhcp2%20dhcpd.conf)
 
 
 
