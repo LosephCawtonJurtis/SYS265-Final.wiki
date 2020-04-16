@@ -1,0 +1,44 @@
+DHCP1 setup
+
+Create wheel user
+* useradd controller
+* passwd controller
+* usermod -aG wheel controller
+
+Networking
+
+* Sudo nmtui
+* Ipv4 configuration set to manual
+* Set addresses 10.0.5.7/24
+* Gateway 10.0.5.1
+* Dns servers 10.0.5.2, 10.0.5.3
+* Search domain sys.local
+* Enable automatically connect
+* Set hostname dhcp1
+
+Install dhcp - Sudo yum install dhcp -y
+* Sudo -i
+* Vim /etc/dhcp/dhcpd.conf
+
+enable DHCPD service
+* Systemctl start dhcpd
+* systemctl status dhcpd
+* systemctl enable dhcpd
+
+Prepare the firewall
+* firewall-cmd --add-service=dhcp --permanent
+* firewall-cmd --reload
+* firewall-cmd --list-all
+
+dhcp2
+* create wheel user controller again
+* same network config except 10.0.5.8/24 is the address
+* install dhcp
+* Open the .conf add the same lines except for the range which is 10.0.5.125 10.0.5.150
+
+
+
+
+
+
+
