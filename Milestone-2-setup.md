@@ -39,6 +39,19 @@ dhcp2
 
 [dhcp2 conf](https://github.com/LosephCawtonJurtis/SYS265-Final/blob/master/dhcp2%20dhcpd.conf)
 
+ANSIBLE
+
+On mgmt02
+
+"adduser controller" "usermod -aG sudo controller"
+
+On util
+
+“adduser controller” “usermod -aG wheel controller”
+
+Nmtui turned on automatically connect and set hostname to util
+
+
 
 
 
