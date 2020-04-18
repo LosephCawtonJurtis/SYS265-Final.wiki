@@ -35,7 +35,7 @@ Prepare the firewall
 dhcp2
 * create wheel user controller again
 * same network config except 10.0.5.8/24 is the address
-* install dhcp, Open the .conf again and add these slightly different lines
+* install dhcp, Open the .conf again and add this file with a different scope
 
 [dhcp2 conf](https://github.com/LosephCawtonJurtis/SYS265-Final/blob/master/dhcp2%20dhcpd.conf)
 
