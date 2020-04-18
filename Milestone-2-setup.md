@@ -51,6 +51,12 @@ On util
 
 Nmtui turned on automatically connect and set hostname to util
 
+For util to join the domain you need to install some help
+
+sudo yum install realmd samba samba-common oddjob oddjob-mkhomedir sssd
+
+sudo realm join --user=sysadmin@sys.local sys.local
+
 
 
 
