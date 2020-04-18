@@ -5,8 +5,8 @@ WAN IP 10.0.17.35
 | dc2(DNS:AD-02)  | 10.0.5.3  | Domain Controller Server Core|
 | dfs1 |   | Server Core File Server|
 | dfs2 |   | Server Core File Server|
-| dhcp1|   | Centos 7 DHCP|
-| dhcp2|   | Centos 7 DHCP|
+| dhcp1| 10.0.5.7  | Centos 7 DHCP|
+| dhcp2| 10.0.5.8  | Centos 7 DHCP|
 | fw1  | 10.0.5.1  | PFsense Firewall|
 | mgmt1(DNS:MGMT-1)| 10.0.5.4  | Server GUI Domain Admin|
 | mgtm2|   | Ubuntu Ansible Controller|
