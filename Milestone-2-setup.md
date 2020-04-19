@@ -45,9 +45,11 @@ On mgmt02
 
 "adduser controller" "usermod -aG sudo controller"
 
-Open hostname file change ubuntu to mgmt-2
+Open hostname and hosts file change ubuntu to mgmt-2
 
 Sudo vi /etc/hostname
+
+Sudo vi /etc/hosts
 
 On util
 
