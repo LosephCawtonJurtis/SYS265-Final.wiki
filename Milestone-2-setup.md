@@ -45,6 +45,10 @@ On mgmt02
 
 "adduser controller" "usermod -aG sudo controller"
 
+Open hostname file change ubuntu to mgmt-2
+
+Sudo vi /etc/hostname
+
 On util
 
 “adduser controller” “usermod -aG wheel controller”
