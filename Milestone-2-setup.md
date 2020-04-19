@@ -51,6 +51,10 @@ Sudo vi /etc/hostname
 
 Sudo vi /etc/hosts
 
+Then enter this command and your hostname should be changed without a reboot
+
+sudo hostname mgmt-2
+
 On util
 
 “adduser controller” “usermod -aG wheel controller”
