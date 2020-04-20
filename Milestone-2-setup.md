@@ -99,7 +99,7 @@ setup a rsa key for passwordless login for ansible nodes keep the default direct
 
 ssh-keygen -t rsa -C "sys265" 
 
-check that ssh agent is working and then copy the keys to the first few nodes(dhcp1,dhcp2,util)
+check that ssh agent is working and then copy the keys to the linux nodes
 
 Eval $(ssh-agent)
 
@@ -108,6 +108,8 @@ ssh-copy-id ~/.ssh/id_rsa.pub controller@dhcp1
 ssh-copy-id ~/.ssh/id_rsa.pub controller@dhcp2
 
 ssh-copy-id ~/.ssh/id_rsa.pub controller@util
+
+ssh-copy-id ~/.ssh/id_rsa.pub controller@docker-1
 
 ssh-add -t 144000
 
