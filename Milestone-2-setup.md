@@ -83,6 +83,25 @@ sudo vi /etc/sudoers.d/sys265
 
 add the line "controller    ALL=(ALL)    NOPASSWD: ALL"
 
+On Docker-1
+
+“adduser controller” “usermod -aG wheel controller”
+
+Change hostname to docker-1
+
+sudo nano /etc/hostname
+
+sudo nano /etc/hosts
+
+sudo reboot
+
+setup for password-less use
+
+sudo vi /etc/sudoers.d/sys265
+
+add the line "controller    ALL=(ALL)    NOPASSWD: ALL"
+
+
 On mgmt-2 will be our ansible manager
 
 sudo apt-add-repository ppa:ansible/ansible
