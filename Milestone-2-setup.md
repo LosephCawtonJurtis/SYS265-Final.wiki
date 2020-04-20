@@ -113,7 +113,8 @@ mkdir -p ansible/roles
 
 cd ansible/
 
-vi inventory.txt
+inventory.txt should look like this for now [inventory.txt](https://github.com/LosephCawtonJurtis/SYS265-Final/blob/master/inventory1.txt)
+vi inventory.txt 
 
 
 
