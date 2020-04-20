@@ -164,6 +164,14 @@ unblock-file .\ansible.ps1
 
 .\ansible.ps1 -Verbose
 
+dfs1 and dfs2 need to be joined to the domain and be given their names this can be done in the sconfig menu once they are rebooted open powershell and get ansible for each of them
+
+“Wget https://raw.githubusercontent.com/ansible/ansible/devel/examples/scripts/ConfigureRemotingForAnsible.ps1 -outfile ansible.ps1”
+
+“unblock-file .\ansible.ps1”
+
+“.\ansible.ps1 -Verbose”
+
 
 
 
