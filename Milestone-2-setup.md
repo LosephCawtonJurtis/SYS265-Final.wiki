@@ -95,6 +95,26 @@ sudo apt-get install python-pip python-setuptools -y
 
 sudo pip install wheel pywinrm pywinrm[kerberos]
 
+setup a rsa key for passwordless login for ansible nodes keep the default directory and add a passowrd of your choice
+
+ssh-keygen -t rsa -C "sys265" 
+
+check that ssh agent is working and add the key for an extended period
+
+Eval $(ssh-agent)
+
+ssh-add -t 144000
+
+Now that in the your home directory and setup ansible's
+
+cd ~
+
+mkdir -p ansible/roles
+
+cd ansible/
+
+vi inventory.txt
+
 
 
 
