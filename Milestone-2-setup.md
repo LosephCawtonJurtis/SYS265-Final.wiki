@@ -39,7 +39,6 @@ dhcp2
 
 [dhcp2 conf](https://github.com/LosephCawtonJurtis/SYS265-Final/blob/master/dhcp2%20dhcpd.conf)
 
-ANSIBLE
 
 On mgmt02
 
@@ -66,6 +65,20 @@ For util to join the domain you need to install some help
 sudo yum install realmd samba samba-common oddjob oddjob-mkhomedir sssd
 
 sudo realm join --user=sysadmin@sys.local sys.local
+
+On mgmt-2 will be our ansible manager
+
+sudo apt-add-repository ppa:ansible/ansible
+
+sudo apt-get update
+
+sudo apt-get install sshpass ansible -y
+
+sudo apt-get install python-pip python-setuptools -y
+
+sudo pip install wheel pywinrm pywinrm[kerberos]
+
+
 
 
 
