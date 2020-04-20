@@ -114,8 +114,14 @@ mkdir -p ansible/roles
 cd ansible/
 
 inventory.txt should look like this for now [inventory.txt](https://github.com/LosephCawtonJurtis/SYS265-Final/blob/master/inventory1.txt)
+
 vi inventory.txt 
 
+check ansible with a couple commands
+
+ansible all -m ping -i inventory.txt
+
+ansible all -a id -i inventory.txt
 
 
 
