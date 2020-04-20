@@ -32,6 +32,12 @@ Prepare the firewall
 * firewall-cmd --reload
 * firewall-cmd --list-all
 
+setup for password-less use
+
+sudo vi /etc/sudoers.d/sys265
+
+add the line "controller    ALL=(ALL)    NOPASSWD: ALL"
+
 dhcp2
 * create wheel user controller again
 * same network config except 10.0.5.8/24 is the address
@@ -39,6 +45,11 @@ dhcp2
 
 [dhcp2 conf](https://github.com/LosephCawtonJurtis/SYS265-Final/blob/master/dhcp2%20dhcpd.conf)
 
+setup for password-less use
+
+sudo vi /etc/sudoers.d/sys265
+
+add the line "controller    ALL=(ALL)    NOPASSWD: ALL"
 
 On mgmt02
 
@@ -65,6 +76,12 @@ For util to join the domain you need to install some help
 sudo yum install realmd samba samba-common oddjob oddjob-mkhomedir sssd
 
 sudo realm join --user=sysadmin@sys.local sys.local
+
+setup for password-less use
+
+sudo vi /etc/sudoers.d/sys265
+
+add the line "controller    ALL=(ALL)    NOPASSWD: ALL"
 
 On mgmt-2 will be our ansible manager
 
