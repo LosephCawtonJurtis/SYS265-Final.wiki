@@ -150,8 +150,19 @@ ansible all -m ping -i inventory.txt
 
 ansible all -a id -i inventory.txt
 
+Now for ansible on windows
 
+On mgmt-1 open a elevated powershell and enter these commands to get ansible
 
+Wget https://raw.githubusercontent.com/ansible/ansible/devel/examples/scripts/ConfigureRemotingForAnsible.ps1 -outfile ansible.ps1
+
+check it and then unblock the files
+
+ls .\ansible.ps1
+
+unblock-file .\ansible.ps1
+
+.\ansible.ps1 -Verbose
 
 
 
