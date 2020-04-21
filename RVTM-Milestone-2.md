@@ -12,6 +12,8 @@ ansible windows -i inventory.txt -m win_ping --ask-pass
 
 ### Expected Results
 
+all nodes will respond
+
 ### Actual Results
 
 ### PASS/FAIL
