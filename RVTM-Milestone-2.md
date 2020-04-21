@@ -8,7 +8,7 @@ on mgmt-2 in the ansible directory enter these commands
 
 ansible all -a id -i inventory.txt
 
-ansible windows -a id -i inventory.txt -m win_ping --ask-pass
+ansible windows -i inventory.txt -m win_ping --ask-pass
 
 ### Expected Results
 
