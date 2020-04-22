@@ -172,7 +172,7 @@ dfs1 and dfs2 need to be joined to the domain and be given their names this can 
 
 “.\ansible.ps1 -Verbose”
 
-Ok now that we have our nodes set we can go back to mgmt-2's ansible directory and update the inventory.txt
+Ok now that we have our nodes set we can go back to mgmt-2's ansible directory and update the inventory.txt file
 
 [updated inventory.txt](https://github.com/LosephCawtonJurtis/SYS265-Final/blob/master/inventory2.txt)
 
