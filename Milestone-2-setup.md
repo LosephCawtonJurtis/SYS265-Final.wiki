@@ -108,7 +108,7 @@
 * ssh-copy-id ~/.ssh/id_rsa.pub controller@dhcp2
 * ssh-copy-id ~/.ssh/id_rsa.pub controller@util
 * ssh-copy-id ~/.ssh/id_rsa.pub controller@docker-1
-* ssh-add -t 144000
+* ssh-add -t 14400000
 
 ### Now go into your home directory and setup one for ansible
 * cd ~
