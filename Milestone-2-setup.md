@@ -83,92 +83,67 @@
 * “adduser controller” 
 * “usermod -aG wheel controller”
 
-Change hostname to docker-1
+### Change hostname from ubuntu to docker-1
+* sudo nano /etc/hostname
+* sudo nano /etc/hosts
+* sudo reboot
 
-sudo nano /etc/hostname
+### setup for password-less sudo
+* sudo vi /etc/sudoers.d/sys265
+* add the line "controller    ALL=(ALL)    NOPASSWD: ALL"
 
-sudo nano /etc/hosts
+# mgmt-2 is be our ansible manager
+* sudo apt-add-repository ppa:ansible/ansible
+* sudo apt-get update
+* sudo apt-get install sshpass ansible -y
+* sudo apt-get install python-pip python-setuptools -y
+* sudo pip install wheel pywinrm pywinrm[kerberos]
 
-sudo reboot
+### setup a rsa key for pass-wordless login for ansible nodes keep the default directory and add a password of your choice
+* ssh-keygen -t rsa -C "sys265" 
 
-setup for password-less use
+### check that ssh agent is working and then copy the keys to the linux nodes
+* Eval $(ssh-agent)
+* ssh-copy-id ~/.ssh/id_rsa.pub controller@dhcp1
+* ssh-copy-id ~/.ssh/id_rsa.pub controller@dhcp2
+* ssh-copy-id ~/.ssh/id_rsa.pub controller@util
+* ssh-copy-id ~/.ssh/id_rsa.pub controller@docker-1
+* ssh-add -t 144000
 
-sudo vi /etc/sudoers.d/sys265
+### Now go into your home directory and setup one for ansible
+* cd ~
+* mkdir -p ansible/roles
+* cd ansible/
 
-add the line "controller    ALL=(ALL)    NOPASSWD: ALL"
+### inventory.txt should look like this for now [inventory.txt](https://github.com/LosephCawtonJurtis/SYS265-Final/blob/master/inventory1.txt)
 
+* vi inventory.txt 
 
-On mgmt-2 will be our ansible manager
-
-sudo apt-add-repository ppa:ansible/ansible
-
-sudo apt-get update
-
-sudo apt-get install sshpass ansible -y
-
-sudo apt-get install python-pip python-setuptools -y
-
-sudo pip install wheel pywinrm pywinrm[kerberos]
-
-setup a rsa key for passwordless login for ansible nodes keep the default directory and add a passowrd of your choice
-
-ssh-keygen -t rsa -C "sys265" 
-
-check that ssh agent is working and then copy the keys to the linux nodes
-
-Eval $(ssh-agent)
-
-ssh-copy-id ~/.ssh/id_rsa.pub controller@dhcp1
-
-ssh-copy-id ~/.ssh/id_rsa.pub controller@dhcp2
-
-ssh-copy-id ~/.ssh/id_rsa.pub controller@util
-
-ssh-copy-id ~/.ssh/id_rsa.pub controller@docker-1
-
-ssh-add -t 144000
-
-Now go into your home directory and setup one for ansible
-
-cd ~
-
-mkdir -p ansible/roles
-
-cd ansible/
-
-inventory.txt should look like this for now [inventory.txt](https://github.com/LosephCawtonJurtis/SYS265-Final/blob/master/inventory1.txt)
-
-vi inventory.txt 
-
-check ansible with a couple commands
+### check ansible with a couple commands
 
 ansible all -m ping -i inventory.txt
 
 ansible all -a id -i inventory.txt
 
-Now for ansible on windows
+# Now for ansible on windows On mgmt-1 open a elevated powershell and enter these commands
 
-On mgmt-1 open a elevated powershell and enter these commands to get ansible
-
-Wget https://raw.githubusercontent.com/ansible/ansible/devel/examples/scripts/ConfigureRemotingForAnsible.ps1 -outfile ansible.ps1
-
-check it and then unblock the files
-
-ls .\ansible.ps1
-
-unblock-file .\ansible.ps1
-
+* Wget https://raw.githubusercontent.com/ansible/ansible/devel/examples/scripts/ConfigureRemotingForAnsible.ps1 -outfile ansible.ps1
+### check it and then unblock the files
+* ls .\ansible.ps1
+* unblock-file .\ansible.ps1
+### check again
 .\ansible.ps1 -Verbose
 
-dfs1 and dfs2 need to be joined to the domain and be given their names this can be done in the sconfig menu once they are rebooted open powershell and get ansible for each of them
+# dfs1 and dfs2 need to be joined to the domain and be given their hostnames this can be done in the sconfig menu once they are rebooted open powershell and get ansible for each of them
 
-“Wget https://raw.githubusercontent.com/ansible/ansible/devel/examples/scripts/ConfigureRemotingForAnsible.ps1 -outfile ansible.ps1”
+* “Wget https://raw.githubusercontent.com/ansible/ansible/devel/examples/scripts/ConfigureRemotingForAnsible.ps1 -outfile ansible.ps1”
+### Check and unblock
+* ls .\ansible.ps1
+* unblock-file .\ansible.ps1
+### check again
+* .\ansible.ps1 -Verbose
 
-“unblock-file .\ansible.ps1”
-
-“.\ansible.ps1 -Verbose”
-
-Ok now that we have our nodes set we can go back to mgmt-2's ansible directory and update the inventory.txt file
+# Ok now that we have our nodes set we can go back to mgmt-2's ansible directory and update the inventory.txt file
 
 [updated inventory.txt](https://github.com/LosephCawtonJurtis/SYS265-Final/blob/master/inventory2.txt)
 
