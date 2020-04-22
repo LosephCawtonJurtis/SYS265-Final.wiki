@@ -7,13 +7,13 @@ MGMT and nodes can communicate via ansible command
 
 on mgmt-2 in the ansible directory enter these commands 
 
-ansible all -m ping -i inventory.txt
+ansible linux -m ping -i inventory.txt
 
 ansible windows -i inventory.txt -m win_ping --ask-pass
 
 ### Expected Results
 
-all the linux machines will successfully respond to the ansible all ping the windows machines will fail but they will succeed with the win_ping thats asks for a password
+All machines will successfully respond
 
 ### Actual Results
 
