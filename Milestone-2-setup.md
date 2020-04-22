@@ -145,7 +145,7 @@ ansible all -a id -i inventory.txt
 ### check again
 * .\ansible.ps1 -Verbose
 
-# Ok now that we have our nodes set we can go back to mgmt-2's ansible directory and update the inventory.txt file
+### Ok now that we have our nodes set we can go back to mgmt-2's ansible directory and update the inventory.txt file
 
 [updated inventory.txt](https://github.com/LosephCawtonJurtis/SYS265-Final/blob/master/inventory2.txt)
 
