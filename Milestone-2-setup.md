@@ -1,11 +1,11 @@
-DHCP1 setup
+# DHCP1 setup
 
-Create wheel user
+### Create wheel user
 * useradd controller
 * passwd controller
 * usermod -aG wheel controller
 
-Networking
+### Networking
 
 * Sudo nmtui
 * Ipv4 configuration set to manual
@@ -16,76 +16,72 @@ Networking
 * Enable automatically connect
 * Set hostname dhcp1
 
-Install dhcp - Sudo yum install dhcp -y
+### Install dhcp 
+* Sudo yum install dhcp -y
 * Sudo -i
 * Vim /etc/dhcp/dhcpd.conf
 
 [dhcp1 conf](https://github.com/LosephCawtonJurtis/SYS265-Final/blob/master/dhcp1%20dhcpd.conf)
 
-enable DHCPD service
+### enable DHCPD service
 * Systemctl start dhcpd
 * systemctl status dhcpd
 * systemctl enable dhcpd
 
-Prepare the firewall
+### Prepare the firewall
 * firewall-cmd --add-service=dhcp --permanent
 * firewall-cmd --reload
 * firewall-cmd --list-all
 
-setup for password-less use
+### setup password-less sudo
 
-sudo vi /etc/sudoers.d/sys265
+* sudo vi /etc/sudoers.d/sys265
 
-add the line "controller    ALL=(ALL)    NOPASSWD: ALL"
+* add the line "controller    ALL=(ALL)    NOPASSWD: ALL"
 
-dhcp2
+# dhcp2
 * create wheel user controller again
-* same network config except 10.0.5.8/24 is the address
-* install dhcp, Open the .conf again and add this file with a different scope
-
+* same network configuration except 10.0.5.8/24 is the address
+* same firewall-cmds
+* install dhcp, Open the .conf again and match the dhcp2 file which has a different scope
 [dhcp2 conf](https://github.com/LosephCawtonJurtis/SYS265-Final/blob/master/dhcp2%20dhcpd.conf)
 
-setup for password-less use
+### setup password-less sudo
+* sudo vi /etc/sudoers.d/sys265
+* add the line "controller    ALL=(ALL)    NOPASSWD: ALL"
 
-sudo vi /etc/sudoers.d/sys265
+# Mgmt02 setup
 
-add the line "controller    ALL=(ALL)    NOPASSWD: ALL"
+### Create user controller
+"adduser controller" 
+"usermod -aG sudo controller"
 
-On mgmt02
+### Open hostname and hosts files to change host from ubuntu to mgmt-2
+* Sudo vi /etc/hostname
+* Sudo vi /etc/hosts
+* Reboot
 
-"adduser controller" "usermod -aG sudo controller"
+# Util setup
 
-Open hostname and hosts file change ubuntu to mgmt-2
+### add controller
+* “adduser controller” 
+* “usermod -aG wheel controller”
 
-Sudo vi /etc/hostname
+### Network configured by dhcp jut turn on the interface
+* Nmtui turned on automatically connect and set hostname to util
 
-Sudo vi /etc/hosts
+### For util to join the domain you need to install some help
+* sudo yum install realmd samba samba-common oddjob oddjob-mkhomedir sssd
+* sudo realm join --user=sysadmin@sys.local sys.local
 
-Then enter this command and your hostname should be changed without a reboot
+### setup for password-less use
+* sudo vi /etc/sudoers.d/sys265
+* add the line "controller    ALL=(ALL)    NOPASSWD: ALL"
 
-sudo hostname mgmt-2
-
-On util
-
-“adduser controller” “usermod -aG wheel controller”
-
-Nmtui turned on automatically connect and set hostname to util
-
-For util to join the domain you need to install some help
-
-sudo yum install realmd samba samba-common oddjob oddjob-mkhomedir sssd
-
-sudo realm join --user=sysadmin@sys.local sys.local
-
-setup for password-less use
-
-sudo vi /etc/sudoers.d/sys265
-
-add the line "controller    ALL=(ALL)    NOPASSWD: ALL"
-
-On Docker-1
-
-“adduser controller” “usermod -aG wheel controller”
+# Docker-1 setup
+### add controller
+* “adduser controller” 
+* “usermod -aG wheel controller”
 
 Change hostname to docker-1
 
