@@ -121,9 +121,8 @@
 
 ### check ansible with a couple commands
 
-ansible all -m ping -i inventory.txt
-
-ansible all -a id -i inventory.txt
+* ansible all -m ping -i inventory.txt
+* ansible all -a id -i inventory.txt
 
 # Now for ansible on windows On mgmt-1 open a elevated powershell and enter these commands
 
