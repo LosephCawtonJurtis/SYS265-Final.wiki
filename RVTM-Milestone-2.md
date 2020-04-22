@@ -17,7 +17,11 @@ All machines will successfully respond
 
 ### Actual Results
 
+windows and linux machines responded
+
 ### PASS/FAIL
+
+pass
 
 
 ***
@@ -37,8 +41,11 @@ sysadmin as the domain controller will be able to login to util
 
 ### Actual Results
 
+sysadmin was able to login the sys.local domain on util
+
 ### PASS/FAIL
 
+pass
 
 ***
 ### #3 Requirement/POC
@@ -57,6 +64,10 @@ wks-1 will be receive an IP from the other DHCP node
 
 ### Actual Results
 
+wks-1 got a new lease from the other dhcp server after the one it was leased to was taken down 
+
 ### PASS/FAIL
+
+pass
 
 # [test video](https://drive.google.com/file/d/1-Z2P7LKt2wqVbB0KPv-ykwGYyOQjyIwV/view)
