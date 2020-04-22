@@ -7,7 +7,7 @@ MGMT and nodes can communicate via ansible command
 
 on mgmt-2 in the ansible directory enter these commands 
 
-ansible all -a id -i inventory.txt
+ansible all -m ping -i inventory.txt
 
 ansible windows -i inventory.txt -m win_ping --ask-pass
 
