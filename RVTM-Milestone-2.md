@@ -13,7 +13,7 @@ ansible windows -i inventory.txt -m win_ping --ask-pass
 
 ### Expected Results
 
-all nodes will respond
+all the linux machines will successfully respond to the ansible all ping the windows machines will fail but they will succeed with the win_ping thats asks for a password
 
 ### Actual Results
 
