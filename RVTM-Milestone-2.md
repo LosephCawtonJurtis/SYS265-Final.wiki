@@ -25,15 +25,15 @@ All machines will successfully respond
 
 1/ Anthony Bonacorsi
 
-Util is in the domain
+Util is domain joined
 
 ### Test
 
-Login into sysadmin@sys.local and perform a sudo command
+Login into the domain controller on util
 
 ### Expected Results
 
-sysadmin as the domain controller will be able to perform the command
+sysadmin as the domain controller will be able to login to util
 
 ### Actual Results
 
