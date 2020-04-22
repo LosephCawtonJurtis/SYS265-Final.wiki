@@ -92,7 +92,7 @@
 * sudo vi /etc/sudoers.d/sys265
 * add the line "controller    ALL=(ALL)    NOPASSWD: ALL"
 
-# mgmt-2 is be our ansible manager
+# mgmt-2 is going to be our ansible manager
 * sudo apt-add-repository ppa:ansible/ansible
 * sudo apt-get update
 * sudo apt-get install sshpass ansible -y
