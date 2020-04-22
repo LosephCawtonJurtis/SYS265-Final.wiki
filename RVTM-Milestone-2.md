@@ -1,4 +1,5 @@
 ### #1 Requirement/POC
+1/ Anthony Bonacorsi
 
 MGMT and nodes can communicate via ansible command
 
@@ -22,6 +23,8 @@ all nodes will respond
 ***
 ### #2 Requirement/POC
 
+1/ Anthony Bonacorsi
+
 Util is in the domain
 
 ### Test
@@ -39,6 +42,8 @@ sysadmin as the domain controller will be able to perform the command
 
 ***
 ### #3 Requirement/POC
+
+1/ Anthony Bonacorsi
 
 DHCP is redundant
 
