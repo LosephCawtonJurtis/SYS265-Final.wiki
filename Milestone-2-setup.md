@@ -51,6 +51,10 @@
 * add the line "controller    ALL=(ALL)    NOPASSWD: ALL"
 
 # Mgmt02 setup
+### Network config with netplan
+* vi /etc/netplan/50-cloud-init.yaml
+* sudo netplan apply
+[50-cloud-init.yaml](https://github.com/LosephCawtonJurtis/SYS265-Final/blob/master/mgmt-2%2050-cloud-init.yaml)
 
 ### Create user controller
 "adduser controller" 
