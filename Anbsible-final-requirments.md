@@ -25,7 +25,7 @@ Now we are going to add a Windows domain user to do this we need to update inven
 
 vi inventory txt
 
-[mine](https://github.com/LosephCawtonJurtis/SYS265-Final/blob/master/inventory3.txt)
+[my inventory.txt](https://github.com/LosephCawtonJurtis/SYS265-Final/blob/master/inventory3.txt)
 
 Then we are going a yml called win_user
 
