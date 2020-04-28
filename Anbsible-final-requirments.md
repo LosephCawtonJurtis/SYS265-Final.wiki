@@ -20,3 +20,19 @@ ansible-playbook -i inventory.txt roles/yum.yml
 
 ansible-playbook -i inventory.txt roles/apt.yml
 
+
+Now we are going to add a Windows domain user to do this we need to update inventory.txt
+
+vi inventory txt
+
+Then we are going a yml called win_user
+
+vi roles/win_user.yml
+
+then run it
+
+ansible-playbook -i inventory.txt roles/win_user.yml --ask-pass
+
+
+
+
