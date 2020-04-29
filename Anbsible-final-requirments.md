@@ -36,7 +36,7 @@ ansible-playbook -i inventory.txt roles/win_user.yml --ask-pass
 
 ### You can of course add linux users too
 
-ansible doesnt allow unprotected passwords so you have to hash it first use mkpasswd it will prompt you with a password to hash
+### ansible doesnt allow unprotected passwords so you have to hash it first use mkpasswd it will prompt you with a password to hash
 
 mkpasswd --method=sha-512
 
