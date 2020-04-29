@@ -46,6 +46,15 @@ vi roles/linux_user.yml
 
 ansible-playbook -i inventory.txt roles/linux_user.yml 
 
+# Installing a application with Ansible
+
+### install webmin from ansible galaxy
+
+ansible-galaxy install semuadmin.webin -p roles/
+
+### create yml file
+
+vi roles/webmin.yml
 
 
 
