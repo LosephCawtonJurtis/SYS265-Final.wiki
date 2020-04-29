@@ -76,7 +76,7 @@ Ansible application installed on util
 
 **Test**
 
-show the webmin ui on wks-1 or 2 by going to http://util.sys.local:10000
+show the webmin ui on wks-1 or 2 by going to https://util.sys.local:10000
 
 **Expected Results**
 
