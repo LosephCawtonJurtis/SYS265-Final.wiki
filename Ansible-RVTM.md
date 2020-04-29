@@ -50,7 +50,7 @@ login into the user created by the yml fungi on util
 
 **Expected Results**
 
-user fungi will be able to login
+user fungi will be able to login on util
 
 **Actual Results**
 
