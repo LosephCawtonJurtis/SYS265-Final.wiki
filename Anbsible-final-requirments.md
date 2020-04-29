@@ -1,4 +1,6 @@
-On mgmt-2 navigate to your ansible roles directory
+# Installing yum and apt packages with ansible
+
+### On mgmt-2 navigate to your ansible roles directory
 
 cd ~/ansible/roles
 
@@ -10,30 +12,37 @@ vi yum.yml
 
 [install yum playbook](https://github.com/LosephCawtonJurtis/SYS265-Final/blob/master/yum.yml)
 
-go back to the ansible directory
-
-cd ..
-
-Now run your play books
+### Now run your play books
 
 ansible-playbook -i inventory.txt roles/yum.yml
 
 ansible-playbook -i inventory.txt roles/apt.yml
 
+# Adding users
 
-Now we are going to add a Windows domain user to do this we need to update inventory.txt
+### Now we are going to add a Windows domain user to do this we need to update inventory.txt
 
 vi inventory txt
 
 [my inventory.txt](https://github.com/LosephCawtonJurtis/SYS265-Final/blob/master/inventory3.txt)
 
-Then we are going a yml called win_user
+### Then we create a yml called win_user
 
 vi roles/win_user.yml
 
-then run it
+### then run it
 
 ansible-playbook -i inventory.txt roles/win_user.yml --ask-pass
+
+### You can of course add linux users too
+
+vi roles/linux_user.yml
+
+### then run it
+
+ansible-playbook -i inventory.txt roles/linux_user.yml 
+
+
 
 
 
