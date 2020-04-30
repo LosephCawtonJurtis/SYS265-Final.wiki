@@ -17,27 +17,6 @@ tree will run because it was installed by ansible
 **PASS/FAIL**
 
 ***
-**#12 Requirement/POC**
-
-1/ Anthony Bonacorsi
-
-Use Ansible to add a yum package
-
-**Test**
-
-Use tree on one of the Ansible on util
-
-**Expected Results**
-
-tree will run because it was installed by ansible
-
-**Actual Results**
-
-**PASS/FAIL**
-
-***
-
-
 
 **#13 Requirement/POC**
 
@@ -52,6 +31,26 @@ login into the user created by the yml fungi on util
 **Expected Results**
 
 user fungi will be able to login on util
+
+**Actual Results**
+
+**PASS/FAIL**
+
+***
+
+**#12 Requirement/POC**
+
+1/ Anthony Bonacorsi
+
+Use Ansible to add a yum package
+
+**Test**
+
+Use tree on one of the Ansible on util
+
+**Expected Results**
+
+tree will run because it was installed by ansible
 
 **Actual Results**
 
