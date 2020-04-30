@@ -1,3 +1,22 @@
+**#11 Requirement/POC**
+
+1/ Anthony Bonacorsi
+
+use Ansible to add a apt package
+
+**Test**
+
+on docker-1 use tree
+
+**Expected Results**
+
+tree will run because it was installed by ansible
+
+**Actual Results**
+
+**PASS/FAIL**
+
+***
 **#12 Requirement/POC**
 
 1/ Anthony Bonacorsi
@@ -18,25 +37,7 @@ tree will run because it was installed by ansible
 
 ***
 
-**#11 Requirement/POC**
 
-1/ Anthony Bonacorsi
-
-use Ansible to add a apt package
-
-**Test**
-
-on docker-1 use tree
-
-**Expected Results**
-
-tree will run because it was installed by ansible
-
-**Actual Results**
-
-**PASS/FAIL**
-
-***
 
 **#13 Requirement/POC**
 
