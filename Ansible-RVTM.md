@@ -117,3 +117,4 @@ application was on util.syslocal:10000, root logged in to show ui
 pass
 
 ***
+[ansible test video](https://drive.google.com/file/d/1t-sFbzm3oMXCIZGV3Eh8xsDjsvmkUeEx/view)
